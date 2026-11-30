@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ananya Anand | Digital Professional Portfolio</title>
+<meta name="description" content="Digital Professional Portfolio of Ananya Anand, MBA candidate (Operations & HR) at Lovely Professional University.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#fbf5f0;--surface:#fff;--ink:#2e1424;--muted:#6d5663;--rose:#b83a63;--rose-soft:#f5dfe6;--gold:#9a6b3c;--line:#e8d9d2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d0f18;--surface:#2a1823;--ink:#f6e9ee;--muted:#c3a9b6;--rose:#ee7fa3;--rose-soft:#4a2335;--gold:#e0b283;--line:#4a3340;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1d0f18;--surface:#2a1823;--ink:#f6e9ee;--muted:#c3a9b6;--rose:#ee7fa3;--rose-soft:#4a2335;--gold:#e0b283;--line:#4a3340;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+a{color:var(--rose)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{padding:16px 0;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+nav b{font-family:Fraunces,Georgia,serif;font-size:1.2rem;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--rose)}
+.hero{padding:56px 0 44px}
+.ribbon{display:inline-block;background:var(--rose);color:#fff;padding:6px 26px 6px 16px;font-size:.88rem;font-weight:500;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%);margin-bottom:18px}
+.hero h1{font-size:clamp(2.6rem,8vw,4.6rem);font-weight:700}
+.hero .sub{font-size:1.1rem;color:var(--muted);margin:12px 0 18px}
+.hero p{max-width:66ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;border:1.5px solid var(--rose);text-decoration:none;font-weight:500;color:var(--rose)}
+.btn.fill{background:var(--rose);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:14px 16px 14px 0}
+.facts b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.05rem}
+.facts span{color:var(--muted);font-size:.9rem}
+section{padding:44px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 26px}
+.goals{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.goal{border-left:4px solid var(--rose);padding:4px 0 4px 16px}
+.goal h3{font-size:1.1rem;margin-bottom:4px}
+.goal p{margin:0;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:20px}
+.card h3{font-size:1.4rem;margin-bottom:12px}
+.meta{display:grid;grid-template-columns:90px 1fr;gap:6px 14px;margin:0 0 12px}
+.meta dt{color:var(--gold);font-weight:700;font-size:.9rem}
+.meta dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 18px;list-style:none}
+.chips li{background:var(--rose-soft);padding:4px 14px;border-radius:999px;font-size:.9rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+.cert h3{font-size:1.05rem;margin-bottom:4px}
+.cert p{margin:0 0 8px;color:var(--muted);font-size:.92rem}
+.pending{color:var(--muted);font-size:.88rem;font-style:italic}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0;padding:0;list-style:none;font-size:.9rem}
+.flow li{background:var(--rose-soft);padding:5px 14px;border-radius:8px}
+.flow li+li::before{content:"\2192";margin-right:10px;color:var(--rose)}
+.flow li+li{background:none;padding:0}
+.flow li+li span{background:var(--rose-soft);padding:5px 14px;border-radius:8px}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.plan div{background:var(--rose-soft);border-radius:12px;padding:16px}
+.plan b{display:block;margin-bottom:4px}
+.plan span{font-size:.93rem;color:var(--muted)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.links a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink)}
+.links a b{display:block;font-family:Fraunces,Georgia,serif;font-size:1.15rem}
+.links a span{color:var(--rose);font-size:.9rem;word-break:break-all}
+footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Ananya Anand</b>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Certifications</a><a href="#exposure">Industry &amp; Competitions</a><a href="#venture">Venture</a><a href="#connect">Connect</a></div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+<span class="ribbon">Digital Professional Portfolio</span>
+<h1>Ananya Anand</h1>
+<p class="sub">MBA Candidate (Operations &amp; HR) | BCA Graduate | Brand Founder, Nevoria</p>
+<p>I am an MBA student at Lovely Professional University (2026–2028), specialising in Operations and Human Resources. My BCA background taught me to think in systems, and my work on Nevoria, a ribbon bouquet brand I am growing from an unbranded product into a recognisable brand, taught me how supply, process and people decide whether a business works.</p>
+<div class="btns"><a class="btn fill" href="https://www.linkedin.com/in/aananya-a-0b5734450" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://www.instagram.com/nevo_ria" target="_blank" rel="noopener">Nevoria on Instagram</a></div>
+<div class="facts">
+<div><b>MBA, 2026–2028</b><span>Lovely Professional University</span></div>
+<div><b>BCA, 2023–2026</b><span>Lovely Professional University</span></div>
+<div><b>5 certifications</b><span>LinkedIn Learning</span></div>
+<div><b>Nevoria</b><span>@nevo_ria on Instagram</span></div>
+</div>
+</div></header>
+
+<section id="about"><div class="wrap">
+<h2>Career aspiration</h2>
+<p class="lead">I am drawn to the part of a business that most customers never see: how work gets planned, made and delivered, and how the people doing it are hired and supported. My aim is to work where those two sides meet.</p>
+<div class="goals">
+<div class="goal"><h3>Make processes work</h3><p>Join an operations or HR operations team early in my career and learn how production, supply chain and hiring run day to day, using my Excel, accounting and AI-in-HR skills.</p></div>
+<div class="goal"><h3>Build capable teams</h3><p>Move into a managerial role where I can improve how teams are recruited, organised and supported so that operations stay efficient.</p></div>
+<div class="goal"><h3>Grow what I own</h3><p>Take the experience back to Nevoria and turn it into a well-run brand with reliable processes and a strong customer base.</p></div>
+</div>
+<h2 style="margin-top:40px">Education</h2>
+<p class="lead" style="margin-bottom:0"><b>MBA (Operations &amp; HR)</b>, Lovely Professional University, 2026–2028<br><b>Bachelor of Computer Applications</b>, Lovely Professional University, 2023–2026<br><b>12th (Commerce)</b>, Adani Public School, Mundra, Gujarat<br><b>10th</b>, Adani Public School, Mundra, Gujarat</p>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Each project shows my role, the tools used, what was done and what I took from it.</p>
+
+<article class="card"><h3>Nevoria: from unbranded to brand</h3>
+<dl class="meta"><dt>Role</dt><dd>Founder, brand building and operations</dd><dt>Tools</dt><dd>Instagram for brand presence and customer engagement</dd><dt>Product</dt><dd>Ribbon bouquets</dd></dl>
+<p><b>Overview.</b> Nevoria started as an unbranded ribbon bouquet business. I am turning it into a brand with its own name, identity and online presence, and managing how the product is made and presented.</p>
+<p><b>Outcome.</b> A live brand presence at <a href="https://www.instagram.com/nevo_ria" target="_blank" rel="noopener">@nevo_ria</a>, and hands-on learning about branding, sourcing, customer demand and order fulfilment.</p></article>
+
+<article class="card"><h3>Operations live project: manufacturing process analysis</h3>
+<dl class="meta"><dt>Role</dt><dd>Researcher and report author</dd><dt>Tools</dt><dd>Process mapping, field research, report writing</dd></dl>
+<p><b>Overview.</b> I selected a manufacturing industry and studied its whole manufacturing process for its product, from inputs to finished goods, and investigated how each stage works.</p>
+<p><b>Outcome.</b> A written report documenting the end-to-end process, which strengthened my grounding in operations management.</p>
+<ul class="flow"><li>Raw material</li><li><span>Production stages</span></li><li><span>Quality checks</span></li><li><span>Finished product</span></li></ul></article>
+
+<article class="card"><h3>Hospital queue management system</h3>
+<dl class="meta"><dt>Role</dt><dd>Team member (BCA project)</dd><dt>Tools</dt><dd>Ionic Framework</dd></dl>
+<p><b>Overview.</b> A queue management application designed to organise patient waiting in a hospital, so patients are served in order and the process is easier to follow.</p>
+<p><b>Outcome.</b> Completed as a BCA academic project. It showed me how a technology system can solve a real operations problem like waiting time.</p></article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Certifications &amp; skills</h2>
+<p class="lead">Skills grouped by how they support my Operations and HR pathway, followed by the courses I have completed.</p>
+<div class="grid2" style="margin-bottom:26px">
+<div><h3 style="font-size:1.15rem;margin-bottom:10px">Operations &amp; business</h3><ul class="chips"><li>Operations management</li><li>Process analysis</li><li>Supply chain basics</li><li>Accounting foundations</li><li>Branding</li></ul></div>
+<div><h3 style="font-size:1.15rem;margin-bottom:10px">HR &amp; analytical</h3><ul class="chips"><li>AI in recruiting</li><li>AI in HR</li><li>Excel</li><li>Business communication</li></ul></div>
+</div>
+<div class="grid2" id="certs"></div>
+</div></section>
+
+<section id="exposure"><div class="wrap">
+<h2>Industry exposure &amp; competitions</h2>
+<p class="lead">What I took part in, what I observed or contributed, and what I learned.</p>
+<article class="card"><h3>Industry visit: BD Agro</h3>
+<p><b>What I did.</b> Visited a nearby firm, BD Agro, and observed its manufacturing operations and supply chain.</p>
+<p><b>What I learned.</b> How production stages and supply chain coordination connect, and why efficiency at each step affects cost and delivery.</p>
+</article>
+<article class="card"><h3>Management Mosaic</h3>
+<p><b>What I did.</b> Participated in Management Mosaic, a management event.</p>
+<p><b>What I learned.</b> Applying management concepts in a competitive, team setting.</p>
+</article>
+<article class="card"><h3>BSmart business case study: Mahindra Finance</h3>
+<p><b>The case.</b> “From harvesters to houses: Mahindra Finance shifts gears, gets growth” looks at how the company is diversifying from decade-old rural vehicle financing into affordable housing and micro and small enterprises (MSMEs).</p>
+<p><b>What I did.</b> Submitted answers to both case questions on the BSmart app (2 of 2 answered). In my answer I explained that relying heavily on rural vehicle and mobility financing, over 80% of the business, leaves the company exposed to changes in the rural economy.</p>
+<p><b>What I learned.</b> Why portfolio diversification reduces risk and creates multiple revenue streams.</p></article>
+</div></section>
+
+<section id="venture"><div class="wrap">
+<h2>Startup &amp; leadership</h2>
+<article class="card"><h3>Nevoria: founder</h3>
+<p><b>The venture.</b> A ribbon bouquet brand built from an unbranded product.</p>
+<p><b>My role and impact.</b> I own the brand idea, how the product is presented, and how it reaches customers on Instagram. Running it taught me ownership, planning and customer focus.</p>
+<p><a href="https://www.instagram.com/nevo_ria" target="_blank" rel="noopener">View @nevo_ria</a></p></article>
+</div></section>
+
+<section><div class="wrap">
+<h2>Areas for further improvement</h2>
+<p class="lead">This is version 1 of my portfolio. These are the gaps I plan to close next.</p>
+<div class="plan">
+<div><b>Corporate internship</b><span>Gain an operations or HR internship with measurable results to add as evidence.</span></div>
+<div><b>HR and operations case work</b><span>Add more case studies and process-improvement projects with data.</span></div>
+<div><b>Nevoria growth metrics</b><span>Track orders, reach and repeat customers, and publish them as outcomes.</span></div>
+<div><b>Technical profiles</b><span>Add a GitHub profile with my BCA project code.</span></div>
+</div>
+</div></section>
+
+<section id="connect"><div class="wrap">
+<h2>Connect</h2>
+<div class="links">
+<a href="https://www.linkedin.com/in/aananya-a-0b5734450" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/aananya-a-0b5734450</span></a>
+<a href="https://www.instagram.com/nevo_ria" target="_blank" rel="noopener"><b>Nevoria on Instagram</b><span>instagram.com/nevo_ria</span></a>
+</div>
+</div></section>
+
+<footer><div class="wrap">© 2026 Ananya Anand. Digital Professional Portfolio, Version 1. MGNM500 Career Planning, Lovely Professional University.</div></footer>
+
+<script>
+// Paste real proof URLs here (certificate links, visit photos, etc.). Empty = shows "to be added".
+var LINKS={ai_hr:"",ops_cert:"",accounting:"",recruiting:"",excel:"",bdagro:"",mosaic:""};
+var CERTS=[
+["ai_hr","Developing AI Skills in Human Resources"],
+["ops_cert","Operations Management Professional Certificate","Jack Welch Management Institute, via LinkedIn Learning"],
+["accounting","Accounting Foundations"],
+["recruiting","Harnessing AI in the Recruiting Life Cycle"],
+["excel","Excel Essential Training"]];
+function proof(k,label){var u=LINKS[k];return u?'<a href="'+u+'" target="_blank" rel="noopener">'+label+'</a>':'';}
+document.getElementById("certs").innerHTML=CERTS.map(function(c){
+return '<div class="cert"><h3>'+c[1]+'</h3><p>'+(c[2]||"LinkedIn Learning")+'</p>'+proof(c[0],"View certificate")+'</div>';}).join("");
+document.querySelectorAll("[data-proof]").forEach(function(e){e.innerHTML=proof(e.getAttribute("data-proof"),"View proof");});
+</script>
+</body>
+</html>
